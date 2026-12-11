@@ -6,7 +6,7 @@
       "coin": "bsv",
       "ticker": "BSV",
       "sourceId": "bsv",
-      "rawPath": "transactions/bsv/00009123a7d7331ae72422b2277b64394a5295b33345f0b113269fbd93fb0cbe.json",
+      "rawPath": "transactions/bsv/00/00009123a7d7331ae72422b2277b64394a5295b33345f0b113269fbd93fb0cbe.json",
       "summary": {
         "txid": "00009123a7d7331ae72422b2277b64394a5295b33345f0b113269fbd93fb0cbe",
         "coin": "bsv",
@@ -24,7 +24,7 @@
       "coin": "bsv",
       "ticker": "BSV",
       "sourceId": "bsv",
-      "rawPath": "transactions/bsv/0000ee47b528f609ce7784fc90a2e137edfae13eb348596acbdb3bd5dbccc666.json",
+      "rawPath": "transactions/bsv/00/0000ee47b528f609ce7784fc90a2e137edfae13eb348596acbdb3bd5dbccc666.json",
       "summary": {
         "txid": "0000ee47b528f609ce7784fc90a2e137edfae13eb348596acbdb3bd5dbccc666",
         "coin": "bsv",
@@ -42,7 +42,7 @@
       "coin": "bsv",
       "ticker": "BSV",
       "sourceId": "bsv",
-      "rawPath": "transactions/bsv/00010fabaa244e67e3f9254e94f1243e6110e8810b43d7643c210c95ed535a45.json",
+      "rawPath": "transactions/bsv/00/00010fabaa244e67e3f9254e94f1243e6110e8810b43d7643c210c95ed535a45.json",
       "summary": {
         "txid": "00010fabaa244e67e3f9254e94f1243e6110e8810b43d7643c210c95ed535a45",
         "coin": "bsv",
@@ -60,7 +60,7 @@
       "coin": "bsv",
       "ticker": "BSV",
       "sourceId": "bsv",
-      "rawPath": "transactions/bsv/0001621d28520f6c958f9f907d9e00f3350c8b16e41472ab3e0b9a7fbcb9d89a.json",
+      "rawPath": "transactions/bsv/00/0001621d28520f6c958f9f907d9e00f3350c8b16e41472ab3e0b9a7fbcb9d89a.json",
       "summary": {
         "txid": "0001621d28520f6c958f9f907d9e00f3350c8b16e41472ab3e0b9a7fbcb9d89a",
         "coin": "bsv",
