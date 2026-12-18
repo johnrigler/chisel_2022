@@ -1,0 +1,15 @@
+{
+  "archiveYear": "2022",
+  "blockTime": 1672073479,
+  "captures": {
+    "9c05f2e082fbb64e70bdd205abc14dcc0be0a444db2cc7bad7ba96b5d01529d4": {
+      "format": "json",
+      "path": "evm/137/37306/37306048/9c05f2e082fbb64e70bdd205abc14dcc0be0a444db2cc7bad7ba96b5d01529d4.json",
+      "verification": "metadata-consistency-only"
+    }
+  },
+  "chainId": 137,
+  "coin": "evm",
+  "height": 37306048,
+  "schema": "chisel-block-captures-v1"
+}
